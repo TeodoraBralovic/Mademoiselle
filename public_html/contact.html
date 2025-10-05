@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html>
+  <head>
+    <title>Mademoiselle</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Teodora Bralovic" />
+    <meta name="description" content="Beauty Trends" />
+    <meta
+      name="keywords"
+      content="beauty, care, skincare,  makeup, cosmetics, haircare"
+    />
+
+    <!--ios compatibility-->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Mademoiselle" />
+    <link rel="apple-touch-icon" href="apple-icon-144x144.png" />
+
+    <!--Android compatibility-->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="Mademoiselle" />
+    <link rel="icon" type="image/png" href="android-icon-192x192.png" />
+
+    <!-- CSS Files -->
+    <link href="css/theme.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <header class="py-3 py-lg-5 bg-white">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="./index.html">
+            <img src="images/logo.png" alt="logo" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#main-menu"
+            aria-controls="main-menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="collapse navbar-collapse" id="main-menu">
+            <ul class="navbar-nav ms-auto pt-3 pt-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-uppercase"
+                  aria-current="page"
+                  href="./about.html"
+                  >about</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./services.html"
+                  >services</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./blog.html">blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./contact.html"
+                  >contact</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section class="contact-section">
+        <div class="container">
+          <article class="contact-item">
+            <div class="row justify-content-md-between">
+              <div class="col-12 col-md-6 col-lg-5 mb-5 mb-md-0">
+                <div class="contact-form-data">
+                  <h3 class="contact-form-section-title mb-5 text-uppercase">
+                    Please contact us using the form bellow
+                  </h3>
+                  <form class="contact-form" method="get" action="">
+                    <div class="form-group">
+                      <input
+                        type="text"
+                        name="contact_name"
+                        value=""
+                        class="form-control"
+                        style="border-radius: 0"
+                        placeholder="Name and surname*"
+                      />
+                      <div class="invalid-feedback"></div>
+                    </div>
+                    <div class="form-group">
+                      <input
+                        type="email"
+                        name="contact_email"
+                        value=""
+                        class="form-control"
+                        style="border-radius: 0"
+                        placeholder="Email address*"
+                      />
+                      <div class="invalid-feedback"></div>
+                    </div>
+                    <div class="form-group">
+                      <input
+                        name="contact_subject"
+                        type="text"
+                        value=""
+                        class="form-control"
+                        style="border-radius: 0"
+                        placeholder="Subject*"
+                      />
+                      <div class="invalid-feedback"></div>
+                    </div>
+                    <div class="form-group">
+                      <textarea
+                        class="form-control"
+                        name="contact_message"
+                        rows="3"
+                        style="border-radius: 0"
+                        placeholder="Enter your message*"
+                      ></textarea>
+                      <div class="invalid-feedback"></div>
+                    </div>
+                    <div class="form-group">
+                      <button
+                        type="submit"
+                        name="send"
+                        value="yes"
+                        class="btn btn-outline-dark px-5 py-3 text-uppercase fw-medium"
+                        style="border-radius: 0"
+                      >
+                        Send message
+                      </button>
+                    </div>
+                  </form>
+                </div>
+              </div>
+              <div class="col-12 col-md-5 col-lg-6">
+                <div class="contact-map">
+                  <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12928.155966617758!2d-2.9902796524151194!3d53.409478727563574!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487b213039fbe11d%3A0xf6ad35c27a457a51!2sDale%20St%2C%20Liverpool%2C%20UK!5e1!3m2!1sen!2srs!4v1751026264761!5m2!1sen!2srs"
+                    width="546"
+                    height="509"
+                    style="border: 0"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="info-section">
+        <article class="info-data animation text-center" data-animation="zoom">
+          <p>
+            <span>146 Douglas Dale Suite 343</span>
+          </p>
+          <p>
+            <a href="tel:560-748-5959">560-748-5959</a>
+          </p>
+          <p>
+            <a href="mailto:cullen_mueller@yahoo.com"
+              >cullen_mueller@yahoo.com</a
+            >
+          </p>
+        </article>
+      </section>
+    </main>
+    <footer>
+      <div
+        class="container text-center d-flex flex-column align-items-center pb-8"
+      >
+        <nav class="social mb-3">
+          <a
+            href="https://facebook.com"
+            target="_blank"
+            class="social-icon fa-brands fa-facebook-f"
+          ></a>
+          <a
+            href="https://twitter.com"
+            target="_blank"
+            class="social-icon fa-brands fa-x-twitter"
+          ></a>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            class="social-icon fa-brands fa-instagram"
+          ></a>
+        </nav>
+        <p class="copyright mb-0">Copyright © 2019 Mademoiselle</p>
+      </div>
+    </footer>
+
+    <script
+      src="https://kit.fontawesome.com/cec4c2684a.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/jquery.js" type="text/javascript"></script>
+
+    <script src="js/bootstrap.bundle.min.js" type="text/javascript"></script>
+    <script src="js/jquery.validate.min.js" type="text/javascript"></script>
+    <script src="js/main.js" type="text/javascript"></script>
+  </body>
+</html>

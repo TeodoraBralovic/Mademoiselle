@@ -1,0 +1,64 @@
+.trend-section {
+  padding: 67px 0 97px;
+  .trend-section-title {
+    margin-bottom: 28px;
+    font-family: $playfairdisplay;
+    line-height: 46px;
+    letter-spacing: 10%;
+    font-weight: 500;
+  }
+  .section-underline {
+  height: 2px;
+  width: 95px;
+  background-color:$navbar-light-hover-color;
+  border: none;}
+  .trend-item {
+    margin-bottom: 49px;
+  }
+  .trend-item-image {
+    position: relative;
+    display: block;
+    margin-top: 41px ;
+    width: 100%;
+    
+  }
+  .trend-item-image img{
+    width: 100%;
+    height: auto;
+  }
+
+  .trend-item-description {
+    position: absolute;
+    left: 27px;
+    right: 27px;
+    bottom: -79.5px;;
+    height: 159px;
+    background-color: #fff;
+    color: #000;
+    padding: 6px 30px 25px 25px;
+    border-radius: 0.25rem;
+    box-sizing: border-box;
+    font-weight: 500;
+    letter-spacing: 1px;
+    
+  }
+  .date {
+    display: block;
+    font-size: 14px;
+    line-height: 46px;
+    font-family: $playfairdisplay;
+    font-style: italic;
+    margin-bottom: 0.25rem;
+  }
+
+  .trend-item-text {
+    line-height: 24px;
+    margin-bottom: 0;
+    font-size: 16px;
+    
+  }
+
+}   
+.trend-section.no-pt {
+  padding-top: 0 !important;
+}

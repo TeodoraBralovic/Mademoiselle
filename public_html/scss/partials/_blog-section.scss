@@ -1,0 +1,38 @@
+.custom-pagination-section {
+  padding: 0px 0 151px;
+
+  .custom-pagination .page-link {
+    font-family: 'Lato', sans-serif;
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 46px;
+    letter-spacing: 0.1em;
+    text-align: center;
+    text-transform: uppercase;
+
+    color: #000;
+    border: none;
+    background: none;
+    padding: 0px 18px;
+    transition: font-weight 0.3s ease;
+  }
+
+  .custom-pagination .page-link:hover {
+    text-decoration: none;
+    background: none;
+    font-weight: 700;
+  }
+
+  .custom-pagination .page-item.active .page-link {
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .custom-pagination .page-item:first-child .page-link,
+  .custom-pagination .page-item:last-child .page-link {
+    font-weight: 500 !important;
+  }
+}
+
+
+

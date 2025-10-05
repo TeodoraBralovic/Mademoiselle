@@ -1,0 +1,30 @@
+$body-font: $lato;
+img{
+    max-width: 100%;
+}
+body{
+    line-height: 2.6rem;
+    font-weight: 300;
+    font-family: $body-font;
+}
+h1, .h1{
+    line-height: 6.8rem;
+}
+h2, .h2{
+    line-height: 5.3rem;
+}
+h3, .h3{
+    line-height: 46px;
+    font-family: $playfairdisplay;
+    text-decoration: uppercase;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: 3px;  
+}
+.section-underline {
+    margin: 28px 0 0 !important;
+    height: 2px;
+    width: 95px;
+    background-color:$navbar-light-hover-color;
+    border: none;
+}

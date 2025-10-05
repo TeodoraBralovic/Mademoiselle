@@ -1,0 +1,35 @@
+.single-service-section{
+    padding: 67px 0 92px;
+
+    .single-service-image{
+        position: sticky;
+        -webkit-position: sticky;
+        top:0;
+        margin-bottom: 46px;
+        img{
+            width: 100%;
+            display: block;
+        }
+    }
+    .single-service-data{
+        h2{
+            font-weight: 400;
+            font-size: 44;
+            margin-bottom: 46px;
+        }
+        .single-service-info{
+            margin-bottom: 10px;
+            font-family: $playfairdisplay;
+            a {
+        font-family: $playfairdisplay;
+      }
+        }
+        .single-service-description{
+            font-weight: 300;
+            font-size: 16px;
+            line-height: 28px;
+            color: #000;
+
+        }
+    }
+}

@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/html.html to edit this template
+-->
+<html>
+  <head>
+    <title>Mademoiselle</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta name="author" content="Teodora Bralovic" />
+    <meta name="description" content="Beauty Trends" />
+    <meta
+      name="keywords"
+      content="beauty, care, skincare,  makeup, cosmetics, haircare"
+    />
+
+    <!--ios compatibility-->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Mademoiselle" />
+    <link rel="apple-touch-icon" href="apple-icon-144x144.png" />
+
+    <!--Android compatibility-->
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="application-name" content="Mademoiselle" />
+    <link rel="icon" type="image/png" href="android-icon-192x192.png" />
+
+    <!-- CSS Files -->
+    <link href="css/theme.css" rel="stylesheet" type="text/css" />
+  </head>
+  <body>
+    <header class="py-3 py-lg-5 bg-white">
+      <nav class="navbar navbar-expand-lg">
+        <div class="container">
+          <a class="navbar-brand" href="./index.html">
+            <img src="images/logo.png" alt="logo" />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#main-menu"
+            aria-controls="main-menu"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <div class="collapse navbar-collapse" id="main-menu">
+            <ul class="navbar-nav ms-auto pt-3 pt-lg-0">
+              <li class="nav-item">
+                <a
+                  class="nav-link active text-uppercase"
+                  aria-current="page"
+                  href="./about.html"
+                  >about</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./services.html"
+                  >services</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./blog.html">blog</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-uppercase" href="./contact.html"
+                  >contact</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section
+        class="hero-section"
+        style="background-image: url('images/hero/hero4.png')"
+      >
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-8 col-md-6 col-lg-5">
+              <article class="hero-content animation" data-animation="zoom">
+                <h1 class="hero-title text-white text-center">About</h1>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- about -->
+
+      <section class="section-about">
+        <div class="container">
+          <div class="row">
+            <!-- Jedan article koji sadrži levi tekst i desni aside -->
+            <article class="col-lg-12 content-article">
+              <div class="row align-items-start">
+                <!-- Leva strana sa tekstom (8 kolona) -->
+                <div class="col-lg-8">
+                  <div class="row">
+                    <!-- Naslov zauzima 5 kolona -->
+                    <div class="col-lg-5">
+                      <h2 class="about-title">ADDICTED TO BEAUTY</h2>
+                    </div>
+                  </div>
+
+                  <div class="row">
+                    <div class="col-12">
+                      <div class="about-text-group">
+                        <p>
+                          The standard chunk of Lorem Ipsum used since the 1500s
+                          is reproduced below for those interested. Sections
+                          1.10.32 and 1.10.33 from "de Finibus Bonorum et
+                          Malorum" by Cicero are also reproduced in their exact
+                          original form, accompanied by English from the 1914
+                          translation by H. Rackham.
+                        </p>
+
+                        <img
+                          src="images/about.png"
+                          alt="About image"
+                          class="about-image mb-5"
+                        />
+
+                        <p>
+                          It is a long established fact that a reader will be
+                          distracted by the readable content of a page when
+                          looking at its layout. The point of using Lorem Ipsum
+                          is that it has a more-or-less normal distribution of
+                          letters, as opposed to using 'Content here, content
+                          here', making it look like readable English. Many
+                          desktop publishing packages and web page editors now
+                          use Lorem Ipsum as their default model text, and a
+                          search for 'lorem ipsum' will uncover many web sites
+                          still in their infancy. Various versions have evolved
+                          over the years, sometimes by accident, sometimes on
+                          purpose (injected humour and the like).
+                        </p>
+
+                        <p>
+                          It is a long established fact that a reader will be
+                          distracted by the readable content of a page when
+                          looking at its layout. The point of using Lorem Ipsum
+                          is that it has a more-or-less normal distribution of
+                          letters, as opposed to using '
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Desna strana kao aside (4 kolone) -->
+                <aside
+                  class="col-lg-4 trend-section no-pt"
+                  style="padding-top: 0 !important"
+                >
+                  <form class="sidebar-search mb-5" method="get">
+                    <!-- Search forma -->
+                    <div class="input-group">
+                      <input
+                        type="text"
+                        name="query"
+                        class="form-control"
+                        placeholder="Search"
+                      />
+                      <button
+                        class="btn rounded-0"
+                        type="submit"
+                        style="
+                          background-color: transparent;
+                          border: none;
+                          width: 48px;
+                        "
+                      >
+                        <i class="fas fa-search text-dark"></i>
+                      </button>
+                    </div>
+                  </form>
+                  <!-- Sidebar postovi -->
+                  <article
+                    class="trend-item text-center"
+                    style="margin-bottom: 40px"
+                  >
+                    <a href="./single-blog.html" class="trend-item-image mt-0">
+                      <img src="images/about/about1.png" alt="trend1" />
+                      <div class="trend-item-description mb-5 text-uppercase">
+                        <time datetime="2019-07-13" class="date"
+                          >07/13/2019</time
+                        >
+                        <p class="trend-item-text">
+                          Seven Steps For Keeping Teeth Healthy For A Lifetime
+                        </p>
+                      </div>
+                    </a>
+                  </article>
+
+                  <article
+                    class="trend-item text-center"
+                    style="margin-bottom: 40px"
+                  >
+                    <a href="./single-blog.html" class="trend-item-image mt-0">
+                      <img src="images/about/about2.png" alt="trend2" />
+                      <div class="trend-item-description text-uppercase">
+                        <time datetime="2019-07-13" class="date"
+                          >07/13/2019</time
+                        >
+                        <p class="trend-item-text">
+                          Seven Steps For Keeping Teeth Healthy For A Lifetime
+                        </p>
+                      </div>
+                    </a>
+                  </article>
+
+                  <article class="trend-item text-center">
+                    <a href="./single-blog.html" class="trend-item-image mt-0">
+                      <img src="images/about/about3.png" alt="trend3" />
+                      <div class="trend-item-description text-uppercase">
+                        <time datetime="2019-07-13" class="date"
+                          >07/13/2019</time
+                        >
+                        <p class="trend-item-text">
+                          Seven Steps For Keeping Teeth Healthy For A Lifetime
+                        </p>
+                      </div>
+                    </a>
+                  </article>
+                </aside>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+      <div class="container text-center d-flex flex-column align-items-center">
+        <nav class="social mb-3">
+          <a
+            href="https://facebook.com"
+            target="_blank"
+            class="social-icon fa-brands fa-facebook-f"
+          ></a>
+          <a
+            href="https://twitter.com"
+            target="_blank"
+            class="social-icon fa-brands fa-x-twitter"
+          ></a>
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            class="social-icon fa-brands fa-instagram"
+          ></a>
+        </nav>
+        <p class="copyright mb-0">Copyright © 2019 Mademoiselle</p>
+      </div>
+    </footer>
+
+    <script
+      src="https://kit.fontawesome.com/cec4c2684a.js"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/jquery.js" type="text/javascript"></script>
+    <script src="js/bootstrap.bundle.min.js" type="text/javascript"></script>
+    <script src="js/main.js" type="text/javascript"></script>
+  </body>
+</html>

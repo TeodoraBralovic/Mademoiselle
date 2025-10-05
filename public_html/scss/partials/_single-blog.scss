@@ -1,0 +1,22 @@
+.single-blog-content{
+    .single-blog-data {
+  p {
+    margin-bottom: 47px;
+  }
+}
+    .single-blog-tag{
+        margin-bottom: 225px;
+        .tags-label{
+            margin: 39px 0 15px;
+            font-family: $playfairdisplay;
+            letter-spacing: 0.1rem;
+        }
+        .tags-list a{
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 24px;
+            letter-spacing: 0.1em;
+            text-transform: uppercase; 
+        }
+    }
+}

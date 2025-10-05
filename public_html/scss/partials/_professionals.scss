@@ -1,0 +1,58 @@
+.professionals-section {
+  padding: 127px 0 104px !important;
+
+  .professionals-section-title {
+    margin-bottom: 0px;
+}
+.professionals-article {
+    margin-top: 47px; 
+  }
+  .professionals-image {
+  height: 100%;
+
+  img {
+    width: 100%;
+    display: block;
+    height: auto;
+  }
+}
+
+  .professionals-date {
+    font-size: 16px;
+    line-height: 28px;
+    font-weight: 300;
+    text-align: left; 
+    }
+
+  .professionals-date-text {
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 46px;
+  }
+
+  .border-wrapper {
+    border: 2px solid #ECD9D9;
+    padding: 87px 94px;
+  }
+  .team-slider {
+    .owl-dots {
+      text-align: left;
+      margin-top: 30px;
+    }
+
+    .owl-dot {
+      display: inline-block;
+      width: 18.4px;
+      height: 6px;
+      background-color: #D0B6B6;
+      opacity: 0.4;
+      margin-left: 10px;
+      border-radius: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .owl-dot.active {
+      opacity: 1;
+    }
+  }
+}

@@ -1,0 +1,23 @@
+$copyright-color: #586C88;
+$social-color: #ECD9D9 ;
+footer{
+    padding: 5px 0 38px;
+    .copyright{
+        color: $copyright-color;
+        font-size: 1.2rem;
+        line-height: 2.5rem;
+        font-weight: 500;
+    }
+    .social{
+        .social-icon{
+            color: $social-color;
+            text-decoration: none;
+            font-size: 1.8rem;
+            margin: 0 5px;
+            transition: 0.6s linear;
+            &:hover{
+                transform: rotate(360deg);
+            }
+        }
+    }
+}
